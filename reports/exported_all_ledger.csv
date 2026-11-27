@@ -778,3 +778,131 @@ Net settlement for Equity with settlement number: 2026200,2026-10-23,Book Vouche
 Interest for MTF funded value on 2026-10-23,2026-10-23,Journal Entry,816.444000,0.000000,-69789.683192
 MTF unpledge charges for KRN,2026-10-23,Journal Entry,17.700000,0.000000,-69807.383192
 Call and Trade charges for 2026-10-23,2026-10-23,Journal Entry,59.000000,0.000000,-69866.383192
+Call and Trade charges(Auto Square Off) for 2026-10-26,2026-10-26,Journal Entry,118.000000,0.000000,-69984.383192
+DP Charges for Sale of WALCHANNAG on 26/10/2026,2026-10-26,Journal Entry,15.340000,0.000000,-69999.723192
+DP Charges for Sale of TITAGARH on 26/10/2026,2026-10-26,Journal Entry,15.340000,0.000000,-70015.063192
+MTM obligation reversed for MTF,2026-10-26,MTF Delivery Voucher,0.000000,594000.041753,523984.978561
+MTM obligation blocked for MTF,2026-10-26,MTF Delivery Voucher,535230.081753,0.000000,-11245.103192
+Net settlement for Equity with settlement number: 2026201,2026-10-26,Book Voucher,0.000000,13030.533077,1785.429885
+Interest for MTF funded value on 2026-10-24,2026-10-26,Journal Entry,795.781000,0.000000,989.648885
+Interest for MTF funded value on 2026-10-25,2026-10-26,Journal Entry,795.781000,0.000000,193.867885
+Interest for MTF funded value on 2026-10-26,2026-10-26,Journal Entry,795.781000,0.000000,-601.913115
+MTF unpledge charges for WALCHANNAG,2026-10-26,Journal Entry,17.700000,0.000000,-619.613115
+MTF unpledge charges for TITAGARH,2026-10-26,Journal Entry,17.700000,0.000000,-637.313115
+MTM obligation reversed for MTF,2026-10-27,MTF Delivery Voucher,0.000000,535230.081753,534592.768638
+MTM obligation blocked for MTF,2026-10-27,MTF Delivery Voucher,484166.841753,0.000000,50425.926885
+Interest for MTF funded value on 2026-10-27,2026-10-27,Journal Entry,753.733000,0.000000,49672.193885
+MTM obligation reversed for MTF,2026-10-28,MTF Delivery Voucher,0.000000,484166.841753,533839.035638
+MTM obligation blocked for MTF,2026-10-28,MTF Delivery Voucher,474185.111753,0.000000,59653.923885
+Interest for MTF funded value on 2026-10-28,2026-10-28,Journal Entry,753.733000,0.000000,58900.190885
+MTM obligation reversed for MTF,2026-10-29,MTF Delivery Voucher,0.000000,474185.111753,533085.302638
+MTM obligation blocked for MTF,2026-10-29,MTF Delivery Voucher,463943.681753,0.000000,69141.620885
+Interest for MTF funded value on 2026-10-29,2026-10-29,Journal Entry,753.733000,0.000000,68387.887885
+MTM obligation reversed for MTF,2026-10-30,MTF Delivery Voucher,0.000000,463943.681752,532331.569637
+MTM obligation blocked for MTF,2026-10-30,MTF Delivery Voucher,532353.571752,0.000000,-22.002115
+Interest for MTF funded value on 2026-10-30,2026-10-30,Journal Entry,753.733000,0.000000,-775.735115
+MTM obligation reversed for MTF,2026-11-02,MTF Delivery Voucher,0.000000,532353.571752,531577.836637
+MTM obligation blocked for MTF,2026-11-02,MTF Delivery Voucher,481961.711752,0.000000,49616.124885
+Interest for MTF funded value on 2026-10-31,2026-11-02,Journal Entry,753.733000,0.000000,48862.391885
+Interest for MTF funded value on 2026-11-01,2026-11-02,Journal Entry,753.733000,0.000000,48108.658885
+Interest for MTF funded value on 2026-11-02,2026-11-02,Journal Entry,753.733000,0.000000,47354.925885
+MTM obligation reversed for MTF,2026-11-03,MTF Delivery Voucher,0.000000,481961.711752,529316.637637
+MTM obligation blocked for MTF,2026-11-03,MTF Delivery Voucher,437220.651752,0.000000,92095.985885
+Interest for MTF funded value on 2026-11-03,2026-11-03,Journal Entry,753.733000,0.000000,91342.252885
+Delayed payment charges for October - 2026,2026-11-04,Journal Entry,220.290000,0.000000,91121.962885
+MTM obligation reversed for MTF,2026-11-04,MTF Delivery Voucher,0.000000,437220.651752,528342.614637
+MTM obligation blocked for MTF,2026-11-04,MTF Delivery Voucher,370186.951752,0.000000,158155.662885
+Additional maintenance margin blocked for MTF,2026-11-04,MTF Delivery Voucher,149.871150,0.000000,158005.791735
+Interest for MTF funded value on 2026-11-04,2026-11-04,Journal Entry,753.733000,0.000000,157252.058735
+DP Charges for Sale of GROWW on 05/11/2026,2026-11-05,Journal Entry,15.340000,0.000000,157236.718735
+MTM obligation reversed for MTF,2026-11-05,MTF Delivery Voucher,0.000000,370186.951752,527423.670487
+Additional maintenance margin reversed for MTF,2026-11-05,MTF Delivery Voucher,0.000000,149.871150,527573.541637
+MTM obligation blocked for MTF,2026-11-05,MTF Delivery Voucher,359783.451752,0.000000,167790.089885
+Additional maintenance margin blocked for MTF,2026-11-05,MTF Delivery Voucher,430.901305,0.000000,167359.188580
+Net settlement for Equity with settlement number: 2026209,2026-11-05,Book Voucher,0.000000,65729.821567,233089.010147
+Interest for MTF funded value on 2026-11-05,2026-11-05,Journal Entry,753.733000,0.000000,232335.277147
+MTF unpledge charges for GROWW,2026-11-05,Journal Entry,17.700000,0.000000,232317.577147
+MTM obligation reversed for MTF,2026-11-06,MTF Delivery Voucher,0.000000,359783.451752,592101.028899
+Additional maintenance margin reversed for MTF,2026-11-06,MTF Delivery Voucher,0.000000,430.901305,592531.930204
+MTM obligation blocked for MTF,2026-11-06,MTF Delivery Voucher,377687.181752,0.000000,214844.748452
+Additional maintenance margin blocked for MTF,2026-11-06,MTF Delivery Voucher,609.749325,0.000000,214234.999127
+Interest for MTF funded value on 2026-11-06,2026-11-06,Journal Entry,713.250000,0.000000,213521.749127
+MTM obligation reversed for MTF,2026-11-08,MTF Delivery Voucher,0.000000,377687.181752,591208.930879
+Additional maintenance margin reversed for MTF,2026-11-08,MTF Delivery Voucher,0.000000,609.749325,591818.680204
+MTM obligation blocked for MTF,2026-11-08,MTF Delivery Voucher,360061.821752,0.000000,231756.858452
+Additional maintenance margin blocked for MTF,2026-11-08,MTF Delivery Voucher,542.782012,0.000000,231214.076440
+Interest for MTF funded value on 2026-11-07,2026-11-08,Journal Entry,713.250000,0.000000,230500.826440
+Interest for MTF funded value on 2026-11-08,2026-11-08,Journal Entry,713.250000,0.000000,229787.576440
+Kite Connect API Charges (2026-11-09),2026-11-09,Journal Entry,500.000220,0.000000,229287.576220
+MTM obligation reversed for MTF,2026-11-09,MTF Delivery Voucher,0.000000,360061.821752,589349.397972
+Additional maintenance margin reversed for MTF,2026-11-09,MTF Delivery Voucher,0.000000,542.782012,589892.179984
+MTM obligation blocked for MTF,2026-11-09,MTF Delivery Voucher,354255.371752,0.000000,235636.808232
+Additional maintenance margin blocked for MTF,2026-11-09,MTF Delivery Voucher,470.680625,0.000000,235166.127607
+Interest for MTF funded value on 2026-11-09,2026-11-09,Journal Entry,713.250000,0.000000,234452.877607
+Payout of 100000.0/- to STATE BANK OF INDIA 39951688371 A/C number as per withdrawal request made on 2026-11-11 with reference number 202611115ba1cade72,2026-11-11,Bank Payments,100000.000000,0.000000,134452.877607
+MTM obligation reversed for MTF,2026-11-11,MTF Delivery Voucher,0.000000,354255.371752,488708.249359
+Additional maintenance margin reversed for MTF,2026-11-11,MTF Delivery Voucher,0.000000,470.680625,489178.929984
+MTM obligation blocked for MTF,2026-11-11,MTF Delivery Voucher,317378.671752,0.000000,171800.258232
+Additional maintenance margin blocked for MTF,2026-11-11,MTF Delivery Voucher,430.424887,0.000000,171369.833345
+Interest for MTF funded value on 2026-11-10,2026-11-11,Journal Entry,713.250000,0.000000,170656.583345
+Interest for MTF funded value on 2026-11-11,2026-11-11,Journal Entry,713.250000,0.000000,169943.333345
+MTM obligation reversed for MTF,2026-11-12,MTF Delivery Voucher,0.000000,317378.671752,487322.005097
+Additional maintenance margin reversed for MTF,2026-11-12,MTF Delivery Voucher,0.000000,430.424887,487752.429984
+MTM obligation blocked for MTF,2026-11-12,MTF Delivery Voucher,286486.141752,0.000000,201266.288232
+Additional maintenance margin blocked for MTF,2026-11-12,MTF Delivery Voucher,415.705950,0.000000,200850.582282
+Interest for MTF funded value on 2026-11-12,2026-11-12,Journal Entry,713.250000,0.000000,200137.332282
+MTM obligation reversed for MTF,2026-11-13,MTF Delivery Voucher,0.000000,286486.141752,486623.474034
+Additional maintenance margin reversed for MTF,2026-11-13,MTF Delivery Voucher,0.000000,415.705950,487039.179984
+MTM obligation blocked for MTF,2026-11-13,MTF Delivery Voucher,285489.171752,0.000000,201550.008232
+Additional maintenance margin blocked for MTF,2026-11-13,MTF Delivery Voucher,547.383500,0.000000,201002.624732
+Interest for MTF funded value on 2026-11-13,2026-11-13,Journal Entry,713.250000,0.000000,200289.374732
+MTM obligation reversed for MTF,2026-11-16,MTF Delivery Voucher,0.000000,285489.171752,485778.546484
+Additional maintenance margin reversed for MTF,2026-11-16,MTF Delivery Voucher,0.000000,547.383500,486325.929984
+MTM obligation blocked for MTF,2026-11-16,MTF Delivery Voucher,341635.161752,0.000000,144690.768232
+Additional maintenance margin blocked for MTF,2026-11-16,MTF Delivery Voucher,469.814100,0.000000,144220.954132
+Interest for MTF funded value on 2026-11-14,2026-11-16,Journal Entry,713.250000,0.000000,143507.704132
+Interest for MTF funded value on 2026-11-15,2026-11-16,Journal Entry,713.250000,0.000000,142794.454132
+Interest for MTF funded value on 2026-11-16,2026-11-16,Journal Entry,713.250000,0.000000,142081.204132
+DP Charges for Sale of ANGELONE on 17/11/2026,2026-11-17,Journal Entry,15.340000,0.000000,142065.864132
+MTM obligation reversed for MTF,2026-11-17,MTF Delivery Voucher,0.000000,341635.161752,483701.025884
+Additional maintenance margin reversed for MTF,2026-11-17,MTF Delivery Voucher,0.000000,469.814100,484170.839984
+MTM obligation blocked for MTF,2026-11-17,MTF Delivery Voucher,340617.401752,0.000000,143553.438232
+Additional maintenance margin blocked for MTF,2026-11-17,MTF Delivery Voucher,518.835542,0.000000,143034.602690
+Net settlement for Equity with settlement number: 2026217,2026-11-17,Book Voucher,0.000000,64954.302567,207988.905257
+Interest for MTF funded value on 2026-11-17,2026-11-17,Journal Entry,713.250000,0.000000,207275.655257
+MTF unpledge charges for ANGELONE,2026-11-17,Journal Entry,17.700000,0.000000,207257.955257
+MTM obligation reversed for MTF,2026-11-18,MTF Delivery Voucher,0.000000,340617.401752,547875.357009
+Additional maintenance margin reversed for MTF,2026-11-18,MTF Delivery Voucher,0.000000,518.835542,548394.192551
+MTM obligation blocked for MTF,2026-11-18,MTF Delivery Voucher,345020.601752,0.000000,203373.590799
+Additional maintenance margin blocked for MTF,2026-11-18,MTF Delivery Voucher,488.647212,0.000000,202884.943587
+Interest for MTF funded value on 2026-11-18,2026-11-18,Journal Entry,669.401000,0.000000,202215.542587
+MTM obligation reversed for MTF,2026-11-19,MTF Delivery Voucher,0.000000,345020.601752,547236.144339
+Additional maintenance margin reversed for MTF,2026-11-19,MTF Delivery Voucher,0.000000,488.647212,547724.791551
+MTM obligation blocked for MTF,2026-11-19,MTF Delivery Voucher,341935.231752,0.000000,205789.559799
+Additional maintenance margin blocked for MTF,2026-11-19,MTF Delivery Voucher,333.797562,0.000000,205455.762237
+Interest for MTF funded value on 2026-11-19,2026-11-19,Journal Entry,669.401000,0.000000,204786.361237
+MTM obligation reversed for MTF,2026-11-20,MTF Delivery Voucher,0.000000,341935.231752,546721.592989
+Additional maintenance margin reversed for MTF,2026-11-20,MTF Delivery Voucher,0.000000,333.797562,547055.390551
+MTM obligation blocked for MTF,2026-11-20,MTF Delivery Voucher,349869.741752,0.000000,197185.648799
+Additional maintenance margin blocked for MTF,2026-11-20,MTF Delivery Voucher,246.268802,0.000000,196939.379997
+Interest for MTF funded value on 2026-11-20,2026-11-20,Journal Entry,669.401000,0.000000,196269.978997
+MTM obligation reversed for MTF,2026-11-23,MTF Delivery Voucher,0.000000,349869.741752,546139.720749
+Additional maintenance margin reversed for MTF,2026-11-23,MTF Delivery Voucher,0.000000,246.268802,546385.989551
+MTM obligation blocked for MTF,2026-11-23,MTF Delivery Voucher,372195.151752,0.000000,174190.837799
+Additional maintenance margin blocked for MTF,2026-11-23,MTF Delivery Voucher,196.228525,0.000000,173994.609274
+Interest for MTF funded value on 2026-11-21,2026-11-23,Journal Entry,669.401000,0.000000,173325.208274
+Interest for MTF funded value on 2026-11-22,2026-11-23,Journal Entry,669.401000,0.000000,172655.807274
+Interest for MTF funded value on 2026-11-23,2026-11-23,Journal Entry,669.401000,0.000000,171986.406274
+MTM obligation reversed for MTF,2026-11-25,MTF Delivery Voucher,0.000000,372195.151752,544181.558026
+Additional maintenance margin reversed for MTF,2026-11-25,MTF Delivery Voucher,0.000000,196.228525,544377.786551
+MTM obligation blocked for MTF,2026-11-25,MTF Delivery Voucher,393103.781752,0.000000,151274.004799
+Additional maintenance margin blocked for MTF,2026-11-25,MTF Delivery Voucher,127.622350,0.000000,151146.382449
+Interest for MTF funded value on 2026-11-24,2026-11-25,Journal Entry,669.401000,0.000000,150476.981449
+Interest for MTF funded value on 2026-11-25,2026-11-25,Journal Entry,669.401000,0.000000,149807.580449
+MTM obligation reversed for MTF,2026-11-26,MTF Delivery Voucher,0.000000,393103.781752,542911.362201
+Additional maintenance margin reversed for MTF,2026-11-26,MTF Delivery Voucher,0.000000,127.622350,543038.984551
+MTM obligation blocked for MTF,2026-11-26,MTF Delivery Voucher,379421.641752,0.000000,163617.342799
+Net settlement for Equity with settlement number: 2026223,2026-11-26,Book Voucher,0.000000,55667.982025,219285.324824
+DP Charges for Sale of METROPOLIS on 2026-11-26,2026-11-26,Journal Entry,15.340000,0.000000,219269.984824
+Interest for MTF funded value on 2026-11-26,2026-11-26,Journal Entry,669.401000,0.000000,218600.583824
+MTF unpledge charges for METROPOLIS,2026-11-26,Journal Entry,17.700000,0.000000,218582.883824
