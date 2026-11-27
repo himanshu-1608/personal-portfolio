@@ -906,3 +906,9 @@ Net settlement for Equity with settlement number: 2026223,2026-11-26,Book Vouche
 DP Charges for Sale of METROPOLIS on 2026-11-26,2026-11-26,Journal Entry,15.340000,0.000000,219269.984824
 Interest for MTF funded value on 2026-11-26,2026-11-26,Journal Entry,669.401000,0.000000,218600.583824
 MTF unpledge charges for METROPOLIS,2026-11-26,Journal Entry,17.700000,0.000000,218582.883824
+MTM obligation reversed for MTF,2026-11-27,MTF Delivery Voucher,0.000000,379421.641752,598004.525576
+MTM obligation blocked for MTF,2026-11-27,MTF Delivery Voucher,360077.431752,0.000000,237927.093824
+Additional maintenance margin blocked for MTF,2026-11-27,MTF Delivery Voucher,270.107145,0.000000,237656.986679
+Initial margin charged for MTF,2026-11-27,Book Voucher,49265.966700,0.000000,188391.019979
+Net settlement for Equity with settlement number: 2026224,2026-11-27,Book Voucher,174.065551,0.000000,188216.954428
+Interest for MTF funded value on 2026-11-27,2026-11-27,Journal Entry,622.521000,0.000000,187594.433428
