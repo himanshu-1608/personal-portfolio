@@ -919,3 +919,10 @@ Interest for MTF funded value on 2026-11-28,2026-11-30,Journal Entry,653.775000,
 Interest for MTF funded value on 2026-11-29,2026-11-30,Journal Entry,653.775000,0.000000,178364.330573
 Interest for MTF funded value on 2026-11-30,2026-11-30,Journal Entry,653.775000,0.000000,177710.555573
 MTF pledge charges for AEGISLOG,2026-11-30,Journal Entry,17.700000,0.000000,177692.855573
+MTM obligation reversed for MTF,2026-12-01,MTF Delivery Voucher,0.000000,368270.091752,545962.947325
+MTM obligation blocked for MTF,2026-12-01,MTF Delivery Voucher,340686.031752,0.000000,205276.915573
+Interest for MTF funded value on 2026-12-01,2026-12-01,Journal Entry,653.775000,0.000000,204623.140573
+MTM obligation reversed for MTF,2026-12-02,MTF Delivery Voucher,0.000000,340686.031752,545309.172325
+MTM obligation blocked for MTF,2026-12-02,MTF Delivery Voucher,343202.061752,0.000000,202107.110573
+Additional maintenance margin blocked for MTF,2026-12-02,MTF Delivery Voucher,200.961190,0.000000,201906.149383
+Interest for MTF funded value on 2026-12-02,2026-12-02,Journal Entry,653.775000,0.000000,201252.374383
