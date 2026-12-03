@@ -926,3 +926,9 @@ MTM obligation reversed for MTF,2026-12-02,MTF Delivery Voucher,0.000000,340686.
 MTM obligation blocked for MTF,2026-12-02,MTF Delivery Voucher,343202.061752,0.000000,202107.110573
 Additional maintenance margin blocked for MTF,2026-12-02,MTF Delivery Voucher,200.961190,0.000000,201906.149383
 Interest for MTF funded value on 2026-12-02,2026-12-02,Journal Entry,653.775000,0.000000,201252.374383
+AMC for Demat Account for 31-07-2026 to 29-10-2026,2026-12-03,Journal Entry,88.500000,0.000000,201163.874383
+MTM obligation reversed for MTF,2026-12-03,MTF Delivery Voucher,0.000000,343202.061752,544365.936135
+Additional maintenance margin reversed for MTF,2026-12-03,MTF Delivery Voucher,0.000000,200.961190,544566.897325
+MTM obligation blocked for MTF,2026-12-03,MTF Delivery Voucher,336348.801752,0.000000,208218.095573
+Additional maintenance margin blocked for MTF,2026-12-03,MTF Delivery Voucher,166.300875,0.000000,208051.794698
+Interest for MTF funded value on 2026-12-03,2026-12-03,Journal Entry,653.775000,0.000000,207398.019698
