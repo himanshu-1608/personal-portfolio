@@ -932,3 +932,10 @@ Additional maintenance margin reversed for MTF,2026-12-03,MTF Delivery Voucher,0
 MTM obligation blocked for MTF,2026-12-03,MTF Delivery Voucher,336348.801752,0.000000,208218.095573
 Additional maintenance margin blocked for MTF,2026-12-03,MTF Delivery Voucher,166.300875,0.000000,208051.794698
 Interest for MTF funded value on 2026-12-03,2026-12-03,Journal Entry,653.775000,0.000000,207398.019698
+MTM obligation reversed for MTF,2026-12-04,MTF Delivery Voucher,0.000000,336348.801752,543746.821450
+Additional maintenance margin reversed for MTF,2026-12-04,MTF Delivery Voucher,0.000000,166.300875,543913.122325
+MTM obligation blocked for MTF,2026-12-04,MTF Delivery Voucher,357801.321752,0.000000,186111.800573
+Additional maintenance margin blocked for MTF,2026-12-04,MTF Delivery Voucher,80.953300,0.000000,186030.847273
+Initial margin charged for MTF,2026-12-04,Book Voucher,51707.110400,0.000000,134323.736873
+Net settlement for Equity with settlement number: 2026229,2026-12-04,Book Voucher,244.557396,0.000000,134079.179477
+Interest for MTF funded value on 2026-12-04,2026-12-04,Journal Entry,653.775000,0.000000,133425.404477
