@@ -947,3 +947,9 @@ Interest for MTF funded value on 2026-12-05,2026-12-07,Journal Entry,707.490000,
 Interest for MTF funded value on 2026-12-06,2026-12-07,Journal Entry,707.490000,0.000000,115273.064422
 Interest for MTF funded value on 2026-12-07,2026-12-07,Journal Entry,707.490000,0.000000,114565.574422
 MTF pledge charges for COFORGE,2026-12-07,Journal Entry,17.700000,0.000000,114547.874422
+Kite Connect API Charges (2026-12-08),2026-12-08,Journal Entry,500.000220,0.000000,114047.874202
+MTM obligation reversed for MTF,2026-12-08,MTF Delivery Voucher,0.000000,374408.251752,488456.125954
+Additional maintenance margin reversed for MTF,2026-12-08,MTF Delivery Voucher,0.000000,211.383355,488667.509309
+MTM obligation blocked for MTF,2026-12-08,MTF Delivery Voucher,363397.781752,0.000000,125269.727557
+Additional maintenance margin blocked for MTF,2026-12-08,MTF Delivery Voucher,224.116350,0.000000,125045.611207
+Interest for MTF funded value on 2026-12-08,2026-12-08,Journal Entry,707.490000,0.000000,124338.121207
