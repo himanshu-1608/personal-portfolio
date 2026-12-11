@@ -961,3 +961,9 @@ Additional maintenance margin blocked for MTF,2026-12-09,MTF Delivery Voucher,70
 Net settlement for Equity with settlement number: 2026232,2026-12-09,Book Voucher,0.000000,47160.569526,155161.443021
 Interest for MTF funded value on 2026-12-09,2026-12-09,Journal Entry,707.490000,0.000000,154453.953021
 MTF unpledge charges for DATAPATTNS,2026-12-09,Journal Entry,17.700000,0.000000,154436.253021
+MTM obligation reversed for MTF,2026-12-10,MTF Delivery Voucher,0.000000,379873.231752,534309.484773
+Additional maintenance margin reversed for MTF,2026-12-10,MTF Delivery Voucher,0.000000,70.574062,534380.058835
+MTM obligation blocked for MTF,2026-12-10,MTF Delivery Voucher,376736.451752,0.000000,157643.607083
+Initial margin charged for MTF,2026-12-10,Book Voucher,42043.082400,0.000000,115600.524683
+Net settlement for Equity with settlement number: 2026233,2026-12-10,Book Voucher,174.385648,0.000000,115426.139035
+Interest for MTF funded value on 2026-12-10,2026-12-10,Journal Entry,676.252000,0.000000,114749.887035
