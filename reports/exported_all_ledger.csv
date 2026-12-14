@@ -967,3 +967,10 @@ MTM obligation blocked for MTF,2026-12-10,MTF Delivery Voucher,376736.451752,0.0
 Initial margin charged for MTF,2026-12-10,Book Voucher,42043.082400,0.000000,115600.524683
 Net settlement for Equity with settlement number: 2026233,2026-12-10,Book Voucher,174.385648,0.000000,115426.139035
 Interest for MTF funded value on 2026-12-10,2026-12-10,Journal Entry,676.252000,0.000000,114749.887035
+DP Charges for Sale of AEGISLOG on 2026-12-11,2026-12-11,Journal Entry,15.340000,0.000000,114734.547035
+MTM obligation reversed for MTF,2026-12-11,MTF Delivery Voucher,0.000000,376736.451752,491470.998787
+MTM obligation blocked for MTF,2026-12-11,MTF Delivery Voucher,375893.301752,0.000000,115577.697035
+Net settlement for Equity with settlement number: 2026234,2026-12-11,Book Voucher,0.000000,61089.352595,176667.049630
+Interest for MTF funded value on 2026-12-11,2026-12-11,Journal Entry,710.396000,0.000000,175956.653630
+MTF pledge charges for DATAPATTNS,2026-12-11,Journal Entry,17.700000,0.000000,175938.953630
+MTF unpledge charges for AEGISLOG,2026-12-11,Journal Entry,17.700000,0.000000,175921.253630
