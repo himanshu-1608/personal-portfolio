@@ -974,3 +974,11 @@ Net settlement for Equity with settlement number: 2026234,2026-12-11,Book Vouche
 Interest for MTF funded value on 2026-12-11,2026-12-11,Journal Entry,710.396000,0.000000,175956.653630
 MTF pledge charges for DATAPATTNS,2026-12-11,Journal Entry,17.700000,0.000000,175938.953630
 MTF unpledge charges for AEGISLOG,2026-12-11,Journal Entry,17.700000,0.000000,175921.253630
+DP Charges for Sale of INOXINDIA on 2026-12-14,2026-12-14,Journal Entry,15.340000,0.000000,175905.913630
+MTM obligation reversed for MTF,2026-12-14,MTF Delivery Voucher,0.000000,375893.301752,551799.215382
+MTM obligation blocked for MTF,2026-12-14,MTF Delivery Voucher,380792.151752,0.000000,171007.063630
+Net settlement for Equity with settlement number: 2026235,2026-12-14,Book Voucher,0.000000,71247.184174,242254.247804
+Interest for MTF funded value on 2026-12-12,2026-12-14,Journal Entry,679.142000,0.000000,241575.105804
+Interest for MTF funded value on 2026-12-13,2026-12-14,Journal Entry,679.142000,0.000000,240895.963804
+Interest for MTF funded value on 2026-12-14,2026-12-14,Journal Entry,679.142000,0.000000,240216.821804
+MTF unpledge charges for INOXINDIA,2026-12-14,Journal Entry,17.700000,0.000000,240199.121804
