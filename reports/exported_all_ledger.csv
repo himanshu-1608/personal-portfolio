@@ -982,3 +982,10 @@ Interest for MTF funded value on 2026-12-12,2026-12-14,Journal Entry,679.142000,
 Interest for MTF funded value on 2026-12-13,2026-12-14,Journal Entry,679.142000,0.000000,240895.963804
 Interest for MTF funded value on 2026-12-14,2026-12-14,Journal Entry,679.142000,0.000000,240216.821804
 MTF unpledge charges for INOXINDIA,2026-12-14,Journal Entry,17.700000,0.000000,240199.121804
+DP Charges for Sale of AEGISVOPAK on 2026-12-15,2026-12-15,Journal Entry,15.340000,0.000000,240183.781804
+MTM obligation reversed for MTF,2026-12-15,MTF Delivery Voucher,0.000000,380792.151752,620975.933556
+MTM obligation blocked for MTF,2026-12-15,MTF Delivery Voucher,393891.221752,0.000000,227084.711804
+Additional maintenance margin blocked for MTF,2026-12-15,MTF Delivery Voucher,47.018400,0.000000,227037.693404
+Net settlement for Equity with settlement number: 2026236,2026-12-15,Book Voucher,0.000000,56353.483714,283391.177118
+Interest for MTF funded value on 2026-12-15,2026-12-15,Journal Entry,640.819000,0.000000,282750.358118
+MTF unpledge charges for AEGISVOPAK,2026-12-15,Journal Entry,17.700000,0.000000,282732.658118
