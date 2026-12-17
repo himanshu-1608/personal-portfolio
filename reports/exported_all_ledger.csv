@@ -989,3 +989,10 @@ Additional maintenance margin blocked for MTF,2026-12-15,MTF Delivery Voucher,47
 Net settlement for Equity with settlement number: 2026236,2026-12-15,Book Voucher,0.000000,56353.483714,283391.177118
 Interest for MTF funded value on 2026-12-15,2026-12-15,Journal Entry,640.819000,0.000000,282750.358118
 MTF unpledge charges for AEGISVOPAK,2026-12-15,Journal Entry,17.700000,0.000000,282732.658118
+MTM obligation reversed for MTF,2026-12-16,MTF Delivery Voucher,0.000000,393891.221752,676623.879870
+Additional maintenance margin reversed for MTF,2026-12-16,MTF Delivery Voucher,0.000000,47.018400,676670.898270
+MTM obligation blocked for MTF,2026-12-16,MTF Delivery Voucher,397418.161752,0.000000,279252.736518
+Net settlement for Equity with settlement number: 2026237,2026-12-16,Book Voucher,0.000000,49486.952186,328739.688704
+DP Charges for Sale of DATAPATTNS,2026-12-16,Journal Entry,15.340000,0.000000,328724.348704
+Interest for MTF funded value on 2026-12-16,2026-12-16,Journal Entry,604.364000,0.000000,328119.984704
+MTF unpledge charges for DATAPATTNS,2026-12-16,Journal Entry,17.700000,0.000000,328102.284704
