@@ -996,3 +996,6 @@ Net settlement for Equity with settlement number: 2026237,2026-12-16,Book Vouche
 DP Charges for Sale of DATAPATTNS,2026-12-16,Journal Entry,15.340000,0.000000,328724.348704
 Interest for MTF funded value on 2026-12-16,2026-12-16,Journal Entry,604.364000,0.000000,328119.984704
 MTF unpledge charges for DATAPATTNS,2026-12-16,Journal Entry,17.700000,0.000000,328102.284704
+MTM obligation reversed for MTF,2026-12-17,MTF Delivery Voucher,0.000000,397418.161752,725520.446456
+MTM obligation blocked for MTF,2026-12-17,MTF Delivery Voucher,404071.421752,0.000000,321449.024704
+Interest for MTF funded value on 2026-12-17,2026-12-17,Journal Entry,570.220000,0.000000,320878.804704
