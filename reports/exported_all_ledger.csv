@@ -999,3 +999,6 @@ MTF unpledge charges for DATAPATTNS,2026-12-16,Journal Entry,17.700000,0.000000,
 MTM obligation reversed for MTF,2026-12-17,MTF Delivery Voucher,0.000000,397418.161752,725520.446456
 MTM obligation blocked for MTF,2026-12-17,MTF Delivery Voucher,404071.421752,0.000000,321449.024704
 Interest for MTF funded value on 2026-12-17,2026-12-17,Journal Entry,570.220000,0.000000,320878.804704
+MTM obligation reversed for MTF,2026-12-18,MTF Delivery Voucher,0.000000,404071.421752,724950.226456
+MTM obligation blocked for MTF,2026-12-18,MTF Delivery Voucher,413274.511752,0.000000,311675.714704
+Interest for MTF funded value on 2026-12-18,2026-12-18,Journal Entry,570.220000,0.000000,311105.494704
