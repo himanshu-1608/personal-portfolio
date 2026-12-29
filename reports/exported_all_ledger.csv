@@ -1016,3 +1016,10 @@ Interest for MTF funded value on 2026-12-23,2026-12-23,Journal Entry,570.220000,
 MTM obligation reversed for MTF,2026-12-24,MTF Delivery Voucher,0.000000,441699.071752,721528.906456
 MTM obligation blocked for MTF,2026-12-24,MTF Delivery Voucher,453746.801752,0.000000,267782.104704
 Interest for MTF funded value on 2026-12-24,2026-12-24,Journal Entry,570.220000,0.000000,267211.884704
+MTM obligation reversed for MTF,2026-12-28,MTF Delivery Voucher,0.000000,453746.801752,720958.686456
+MTM obligation blocked for MTF,2026-12-28,MTF Delivery Voucher,463795.191752,0.000000,257163.494704
+Net settlement for Equity with settlement number: 2026244,2026-12-28,Book Voucher,125173.438476,0.000000,131990.056228
+Interest for MTF funded value on 2026-12-25,2026-12-28,Journal Entry,570.220000,0.000000,131419.836228
+Interest for MTF funded value on 2026-12-26,2026-12-28,Journal Entry,570.220000,0.000000,130849.616228
+Interest for MTF funded value on 2026-12-27,2026-12-28,Journal Entry,570.220000,0.000000,130279.396228
+Interest for MTF funded value on 2026-12-28,2026-12-28,Journal Entry,570.220000,0.000000,129709.176228
