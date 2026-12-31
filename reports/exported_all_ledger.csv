@@ -1027,3 +1027,6 @@ MTM obligation reversed for MTF,2026-12-29,MTF Delivery Voucher,0.000000,463795.
 MTM obligation blocked for MTF,2026-12-29,MTF Delivery Voucher,463330.651752,0.000000,130173.716228
 Net settlement for Equity with settlement number: 2026245,2026-12-29,Book Voucher,59357.729508,0.000000,70815.986720
 Interest for MTF funded value on 2026-12-29,2026-12-29,Journal Entry,570.220000,0.000000,70245.766720
+MTM obligation reversed for MTF,2026-12-30,MTF Delivery Voucher,0.000000,463330.651752,533576.418472
+MTM obligation blocked for MTF,2026-12-30,MTF Delivery Voucher,490877.641752,0.000000,42698.776720
+Interest for MTF funded value on 2026-12-30,2026-12-30,Journal Entry,570.220000,0.000000,42128.556720
