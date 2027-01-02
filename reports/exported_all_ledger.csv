@@ -1030,3 +1030,15 @@ Interest for MTF funded value on 2026-12-29,2026-12-29,Journal Entry,570.220000,
 MTM obligation reversed for MTF,2026-12-30,MTF Delivery Voucher,0.000000,463330.651752,533576.418472
 MTM obligation blocked for MTF,2026-12-30,MTF Delivery Voucher,490877.641752,0.000000,42698.776720
 Interest for MTF funded value on 2026-12-30,2026-12-30,Journal Entry,570.220000,0.000000,42128.556720
+DP charges for sale of DHOOTTRANS,2026-12-31,Journal Entry,15.340000,0.000000,42113.216720
+MTM obligation reversed for MTF,2026-12-31,MTF Delivery Voucher,0.000000,490877.641752,532990.858472
+MTM obligation blocked for MTF,2026-12-31,MTF Delivery Voucher,473015.851752,0.000000,59975.006720
+Additional maintenance margin blocked for MTF,2026-12-31,MTF Delivery Voucher,79.498400,0.000000,59895.508320
+Net settlement for Equity with settlement number: 2026247,2026-12-31,Book Voucher,0.000000,59343.566104,119239.074424
+Interest for MTF funded value on 2026-12-31,2026-12-31,Journal Entry,570.220000,0.000000,118668.854424
+MTM obligation reversed for MTF,2027-01-01,MTF Delivery Voucher,0.000000,473015.851752,591684.706176
+Additional maintenance margin reversed for MTF,2027-01-01,MTF Delivery Voucher,0.000000,79.498400,591764.204576
+MTM obligation blocked for MTF,2027-01-01,MTF Delivery Voucher,465756.781752,0.000000,126007.422824
+Additional maintenance margin blocked for MTF,2027-01-01,MTF Delivery Voucher,20.321800,0.000000,125987.101024
+Interest for MTF funded value on 2027-01-01,2027-01-01,Journal Entry,570.220000,0.000000,125416.881024
+Funds auto-settled to the primary bank account  with reference number bc0b9d489a3b93d16292c7,2027-01-01,Bank Payments,125416.880000,0.000000,0.001024
